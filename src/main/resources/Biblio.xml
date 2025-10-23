@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bibliotheque>
+
+    <Livre id="AE01" type="Physique">
+        <titre>Relativity</titre>
+        <annee>1926</annee>
+        <auteur>Albert Einstein</auteur>
+        <nbpages>200</nbpages>
+        <langue>Anglais</langue>
+    </Livre>
+
+    <Livre id="RD01" type="Philosophie">
+        <titre>Discourse on the Method</titre>
+        <annee>1637</annee>
+        <auteur>René Descartes</auteur>
+        <nbpages>150</nbpages>
+        <langue>Français</langue>
+    </Livre>
+
+    <Ecrivain>
+        <Nom>Albert Einstein</Nom>
+        <Livre ref="AE01"/>
+    </Ecrivain>
+
+    <Ecrivain>
+        <Nom>René Descartes</Nom>
+        <Livre ref="RD01"/>
+    </Ecrivain>
+
+</Bibliotheque>
